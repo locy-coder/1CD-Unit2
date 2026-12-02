@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn and practise reading, writing, listening, speaking and grammar in the S1CD English Studio.">
+  <title>S1CD English Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="speaking-assignment-url" content="">
+</head>
+<body id="top">
+  <a class="skip-link" href="#practice">Skip to practice</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">Aa</span><span>English Studio</span></a>
+      <a class="jump" href="#practice">Practice</a>
+      <span class="class">S1CD</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="welcome-title">
+      <div class="hero-copy">
+        <p class="eyebrow">S1CD <span aria-hidden="true">/</span> Units 1 &amp; 2</p>
+        <h1 id="welcome-title">Let’s practise<br><em>English.</em></h1>
+        <p class="intro">Read, write, listen and speak. Learn to talk about your school and the things you like to do.</p>
+        <a class="primary" href="#practice">Choose a skill</a>
+      </div>
+      <div class="hero-visual">
+        <img class="cover-photo" src="studio-cover.webp" alt="" width="1200" height="800" fetchpriority="high">
+        <div class="photo-tape"></div>
+        <span class="cover-spark" aria-hidden="true">✳</span>
+        <span class="cover-caption">School life &amp; hobbies</span>
+      </div>
+    </section>
+    <section id="practice" aria-labelledby="practice-title">
+      <div class="section-head">
+        <h2 id="practice-title">Choose a skill</h2>
+        <div class="progress-wrap">
+          <p id="progress"></p>
+          <progress id="progress-bar" aria-label="Lessons done"></progress>
+        </div>
+      </div>
+      <div id="skills" class="skills" role="group" aria-label="Choose a skill"></div>
+      <div class="classroom">
+        <nav id="lessons" aria-label="Lessons for this skill"></nav>
+        <article id="activity" aria-labelledby="activity-title"></article>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><span>English Studio · S1CD</span><span>This browser saves your writing and the lessons you finish.</span></footer>
+  <script src="lessons.js" defer></script>
+  <script src="guides.js" defer></script>
+  <script src="recording.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
