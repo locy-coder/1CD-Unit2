@@ -1,0 +1,20 @@
+English Studio lesson audio
+
+The lesson audio was generated from English Studio scripts using Pocket TTS by Kyutai.
+https://github.com/kyutai-labs/pocket-tts
+
+Voice references and credits
+
+Anna and Charles use recordings from the CSTR VCTK Corpus by the Centre for
+Speech Technology Research at the University of Edinburgh. Alba uses the
+Casual voice acted by Alba MacKenna. These references are licensed CC BY 4.0.
+https://datashare.ed.ac.uk/handle/10283/3443
+https://creativecommons.org/licenses/by/4.0/
+
+The Bill Boerst reference is a LibriVox recording from the Voice-Zero collection,
+released under CC0.
+https://github.com/OwenTyme/voice-zero
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Reference collection and licence details
+https://huggingface.co/kyutai/tts-voices
